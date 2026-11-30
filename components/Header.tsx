@@ -80,7 +80,6 @@ export default function Header() {
           <button
             type="button"
             onClick={toggleLang}
-            aria-label="Toggle language"
             className={`rounded-full border px-3 py-1.5 text-xs font-semibold tracking-wide transition-colors duration-300 ${
               scrolled
                 ? "border-graphite/20 text-graphite hover:bg-mist"
@@ -103,7 +102,7 @@ export default function Header() {
             type="button"
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
-            className={`-mr-1.5 inline-flex p-1.5 lg:hidden ${
+            className={`-mr-2.5 inline-flex p-2.5 lg:hidden ${
               scrolled ? "text-ink" : "text-paper"
             }`}
           >
@@ -125,7 +124,7 @@ export default function Header() {
               type="button"
               onClick={() => setMenuOpen(false)}
               aria-label="Close menu"
-              className="p-1.5"
+              className="-mr-2.5 p-2.5"
             >
               <IconClose />
             </button>

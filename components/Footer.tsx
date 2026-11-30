@@ -18,7 +18,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-ink pt-16 text-paper">
-      <div className="mx-auto max-w-6xl px-5 pb-10 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 pb-24 sm:px-8 sm:pb-12">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
           <div>
             <div className="flex items-center gap-2.5">
