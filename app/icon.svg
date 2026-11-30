@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <defs>
     <linearGradient id="icon-grad-f" gradientUnits="userSpaceOnUse" x1="40.034" y1="0" x2="88.545" y2="0">
-      <stop offset="0" stop-color="#9b2038" />
-      <stop offset="1" stop-color="#681423" />
+      <stop offset="0" stop-color="#3d7fb3" />
+      <stop offset="1" stop-color="#1b3f56" />
     </linearGradient>
     <linearGradient id="icon-grad-a" gradientUnits="userSpaceOnUse" x1="54.187" y1="0" x2="88.554" y2="0">
-      <stop offset="0" stop-color="#9b2038" />
-      <stop offset="1" stop-color="#681423" />
+      <stop offset="0" stop-color="#3d7fb3" />
+      <stop offset="1" stop-color="#1b3f56" />
     </linearGradient>
   </defs>
   <rect width="100" height="100" rx="22" fill="#ffffff" />

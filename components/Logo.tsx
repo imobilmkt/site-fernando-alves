@@ -24,8 +24,8 @@ export default function LogoMark({ className = "h-8 w-8" }: LogoProps) {
           x2="88.545"
           y2="0"
         >
-          <stop offset="0" stopColor="#9b2038" />
-          <stop offset="1" stopColor="#681423" />
+          <stop offset="0" stopColor="#3d7fb3" />
+          <stop offset="1" stopColor="#1b3f56" />
         </linearGradient>
         <linearGradient
           id={gradA}
@@ -35,8 +35,8 @@ export default function LogoMark({ className = "h-8 w-8" }: LogoProps) {
           x2="88.554"
           y2="0"
         >
-          <stop offset="0" stopColor="#9b2038" />
-          <stop offset="1" stopColor="#681423" />
+          <stop offset="0" stopColor="#3d7fb3" />
+          <stop offset="1" stopColor="#1b3f56" />
         </linearGradient>
       </defs>
       <path
