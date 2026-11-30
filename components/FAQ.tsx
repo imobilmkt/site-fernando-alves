@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import { useLanguage } from "@/lib/language-context";
+import { whatsappHref } from "@/lib/config";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
-import { IconChevronDown } from "./icons";
+import { IconChevronDown, IconWhatsApp } from "./icons";
 
 export default function FAQ() {
   const { dict } = useLanguage();
@@ -57,6 +58,20 @@ export default function FAQ() {
             );
           })}
         </div>
+
+        <Reveal delay={350}>
+          <div className="mt-10 flex justify-center">
+            <a
+              href={whatsappHref(dict.faq.whatsappMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-4 text-sm font-semibold text-paper transition-colors hover:bg-graphite sm:text-base"
+            >
+              <IconWhatsApp className="h-4 w-4" />
+              {dict.faq.ctaLabel}
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

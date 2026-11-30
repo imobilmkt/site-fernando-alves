@@ -27,7 +27,6 @@ export default function Header() {
 
   const links = [
     { href: "#sobre", label: dict.nav.about },
-    { href: "#por-que-miami", label: dict.nav.whyMiami },
     { href: "#servicos", label: dict.nav.services },
     { href: "#imoveis", label: dict.nav.gallery },
     { href: "#como-funciona", label: dict.nav.process },
@@ -46,11 +45,7 @@ export default function Header() {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
         <a href="#top" className="flex items-center gap-2.5">
-          <LogoMark
-            className={`h-7 w-7 transition-colors duration-300 ${
-              scrolled ? "text-ink" : "text-paper"
-            }`}
-          />
+          <LogoMark className="h-7 w-7" />
           <span
             className={`font-display text-[15px] font-semibold leading-none tracking-tight transition-colors duration-300 ${
               scrolled ? "text-ink" : "text-paper"
@@ -121,7 +116,7 @@ export default function Header() {
         <div className="fixed inset-0 z-[60] flex flex-col bg-ink px-6 py-6 text-paper lg:hidden">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2.5">
-              <LogoMark className="h-7 w-7 text-paper" />
+              <LogoMark className="h-7 w-7" />
               <span className="font-display text-[15px] font-semibold">
                 {SITE.name}
               </span>

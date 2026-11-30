@@ -10,7 +10,6 @@ export default function Footer() {
 
   const links = [
     { href: "#sobre", label: dict.nav.about },
-    { href: "#por-que-miami", label: dict.nav.whyMiami },
     { href: "#servicos", label: dict.nav.services },
     { href: "#imoveis", label: dict.nav.gallery },
     { href: "#como-funciona", label: dict.nav.process },
@@ -23,7 +22,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
           <div>
             <div className="flex items-center gap-2.5">
-              <LogoMark className="h-7 w-7 text-paper" />
+              <LogoMark className="h-7 w-7" />
               <span className="font-display text-[15px] font-semibold">
                 {SITE.name}
               </span>

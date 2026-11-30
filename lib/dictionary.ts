@@ -7,7 +7,6 @@ export interface Dictionary {
   };
   nav: {
     about: string;
-    whyMiami: string;
     services: string;
     gallery: string;
     process: string;
@@ -24,29 +23,29 @@ export interface Dictionary {
     ctaSecondary: string;
     trust: string[];
   };
-  whyMiami: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    items: { title: string; description: string }[];
-  };
   services: {
     eyebrow: string;
     title: string;
     subtitle: string;
     items: { title: string; description: string }[];
+    ctaLabel: string;
+    whatsappMessage: string;
   };
   gallery: {
     eyebrow: string;
     title: string;
     subtitle: string;
     captions: string[];
+    ctaLabel: string;
+    whatsappMessage: string;
   };
   process: {
     eyebrow: string;
     title: string;
     subtitle: string;
     steps: { title: string; description: string }[];
+    ctaLabel: string;
+    whatsappMessage: string;
   };
   about: {
     eyebrow: string;
@@ -55,11 +54,21 @@ export interface Dictionary {
     credentials: string[];
     ctaLabel: string;
   };
+  investmentCase: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: { title: string; description: string }[];
+    ctaLabel: string;
+    whatsappMessage: string;
+  };
   faq: {
     eyebrow: string;
     title: string;
     subtitle: string;
     items: { question: string; answer: string }[];
+    ctaLabel: string;
+    whatsappMessage: string;
   };
   finalCta: {
     title: string;
@@ -93,7 +102,6 @@ export const dictionaries: Record<Lang, Dictionary> = {
     },
     nav: {
       about: "Sobre",
-      whyMiami: "Por que Miami",
       services: "Serviços",
       gallery: "Imóveis",
       process: "Como funciona",
@@ -106,41 +114,13 @@ export const dictionaries: Record<Lang, Dictionary> = {
       headline: "Seu imóvel em Miami,",
       headlineAccent: "do jeito certo.",
       subheadline:
-        "Assessoria completa para brasileiros comprarem apartamentos e casas na Flórida — em português, do primeiro contato ao fechamento.",
-      ctaPrimary: "Quero comprar",
+        "Assessoria completa para brasileiros investirem ou comprarem apartamentos e casas na Flórida — em português, do primeiro contato ao fechamento.",
+      ctaPrimary: "Quero achar o imóvel ideal",
       ctaSecondary: "Como funciona",
       trust: [
         "Atendimento 100% em português",
         "Parceiro Compass",
         "Processo remoto, sem precisar viajar",
-      ],
-    },
-    whyMiami: {
-      eyebrow: "POR QUE A FLÓRIDA",
-      title: "Um dos destinos mais sólidos para investir fora do Brasil",
-      subtitle:
-        "Miami segue entre os mercados imobiliários mais procurados por brasileiros — e não por acaso.",
-      items: [
-        {
-          title: "Patrimônio em dólar",
-          description:
-            "Proteja parte do seu patrimônio em uma moeda forte, em um mercado com histórico de valorização consistente.",
-        },
-        {
-          title: "Sem exigência de visto",
-          description:
-            "Você não precisa de visto, green card ou cidadania para comprar um imóvel nos Estados Unidos.",
-        },
-        {
-          title: "Processo pode ser remoto",
-          description:
-            "Com procuração e suporte correto, é possível concluir a compra sem sair do Brasil.",
-        },
-        {
-          title: "Financiamento para estrangeiros",
-          description:
-            "Existem linhas de crédito específicas para brasileiros, com parceiros que conheço e indico.",
-        },
       ],
     },
     services: {
@@ -152,7 +132,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
         {
           title: "Seleção sob medida",
           description:
-            "Curadoria de imóveis alinhados ao seu objetivo: moradia, renda com aluguel ou valorização.",
+            "Entendo o que você precisa — estilo de vida, orçamento e objetivo — e uso minha vivência como corretor local em Miami para te mostrar o imóvel ideal, não só uma lista de opções.",
         },
         {
           title: "Visitas e negociação",
@@ -180,6 +160,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "Nada de traduzir contratos sozinho — eu traduzo o processo americano para você.",
         },
       ],
+      ctaLabel: "Quero esse suporte",
+      whatsappMessage:
+        "Olá Fernando! Vi os serviços no site e quero saber como você pode me ajudar a comprar um imóvel em Miami.",
     },
     gallery: {
       eyebrow: "MIAMI À VISTA",
@@ -192,6 +175,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
         "Área de piscina de um residencial de alto padrão",
         "Piscina e deck com vista para o mar",
       ],
+      ctaLabel: "Quero ver imóveis disponíveis",
+      whatsappMessage:
+        "Olá Fernando! Vi as fotos no site e quero saber mais sobre imóveis disponíveis em Miami.",
     },
     process: {
       eyebrow: "COMO FUNCIONA",
@@ -224,6 +210,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "Acompanho todo o fechamento até a entrega oficial das chaves do seu imóvel.",
         },
       ],
+      ctaLabel: "Quero começar meu processo",
+      whatsappMessage:
+        "Olá Fernando! Entendi como funciona o processo e quero começar minha busca por um imóvel em Miami.",
     },
     about: {
       eyebrow: "QUEM VAI TE ATENDER",
@@ -239,6 +228,37 @@ export const dictionaries: Record<Lang, Dictionary> = {
         "Atendimento em português",
       ],
       ctaLabel: "Falar com Fernando",
+    },
+    investmentCase: {
+      eyebrow: "COMO INVESTIR EM MIAMI",
+      title: "Por que Miami é um dos destinos preferidos por quem investe fora do Brasil",
+      subtitle:
+        "Miami segue entre os mercados imobiliários mais procurados por brasileiros — e não por acaso.",
+      items: [
+        {
+          title: "Patrimônio protegido em dólar",
+          description:
+            "Proteja parte do seu patrimônio em uma moeda forte, em um mercado com histórico de valorização consistente.",
+        },
+        {
+          title: "Sem exigência de visto",
+          description:
+            "Você não precisa de visto, green card ou cidadania para investir em um imóvel nos Estados Unidos.",
+        },
+        {
+          title: "Processo pode ser remoto",
+          description:
+            "Com procuração e o suporte correto, é possível concluir o investimento sem sair do Brasil.",
+        },
+        {
+          title: "Financiamento para estrangeiros",
+          description:
+            "Existem linhas de crédito específicas para brasileiros, com parceiros que conheço e indico.",
+        },
+      ],
+      ctaLabel: "Quero saber se é um bom investimento pra mim",
+      whatsappMessage:
+        "Olá Fernando! Vi no site os benefícios de investir em Miami e quero entender se é um bom investimento para o meu perfil.",
     },
     faq: {
       eyebrow: "DÚVIDAS FREQUENTES",
@@ -277,6 +297,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "É a etapa final da compra, quando a documentação e os recursos são formalizados e as chaves são oficialmente transferidas para você. Acompanho esse processo do início ao fim.",
         },
       ],
+      ctaLabel: "Minha dúvida não está aqui",
+      whatsappMessage:
+        "Olá Fernando! Tenho uma dúvida sobre comprar um imóvel em Miami que não encontrei nas perguntas frequentes do site.",
     },
     finalCta: {
       title: "Vamos dar o primeiro passo?",
@@ -310,7 +333,6 @@ export const dictionaries: Record<Lang, Dictionary> = {
     },
     nav: {
       about: "About",
-      whyMiami: "Why Miami",
       services: "Services",
       gallery: "Properties",
       process: "How it works",
@@ -323,41 +345,13 @@ export const dictionaries: Record<Lang, Dictionary> = {
       headline: "Your property in Miami,",
       headlineAccent: "done right.",
       subheadline:
-        "Full-service guidance for Brazilians buying apartments and homes in Florida — from the first conversation to closing.",
-      ctaPrimary: "I want to buy",
+        "Full-service guidance for Brazilians investing in or buying apartments and homes in Florida — from the first conversation to closing.",
+      ctaPrimary: "I want to find my ideal property",
       ctaSecondary: "How it works",
       trust: [
         "Portuguese-speaking service",
         "Compass affiliate",
         "Remote process, no travel required",
-      ],
-    },
-    whyMiami: {
-      eyebrow: "WHY FLORIDA",
-      title: "One of the most solid destinations to invest abroad",
-      subtitle:
-        "Miami remains one of the most sought-after real estate markets for Brazilians — and for good reason.",
-      items: [
-        {
-          title: "Wealth in U.S. dollars",
-          description:
-            "Protect part of your wealth in a strong currency, in a market with a track record of consistent appreciation.",
-        },
-        {
-          title: "No visa required",
-          description:
-            "You don't need a visa, green card or citizenship to buy property in the United States.",
-        },
-        {
-          title: "The process can be remote",
-          description:
-            "With a power of attorney and the right support, you can complete the purchase without leaving Brazil.",
-        },
-        {
-          title: "Financing for foreign buyers",
-          description:
-            "Specific credit lines exist for Brazilian buyers, through partners I know and recommend.",
-        },
       ],
     },
     services: {
@@ -369,7 +363,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
         {
           title: "Tailored property search",
           description:
-            "Curated listings aligned with your goal: a home, rental income, or long-term appreciation.",
+            "I take the time to understand what you need — lifestyle, budget and goals — and use my hands-on expertise as a local Miami broker to find your ideal property, not just a list of listings.",
         },
         {
           title: "Showings and negotiation",
@@ -397,6 +391,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "No need to translate contracts on your own — I translate the U.S. process for you.",
         },
       ],
+      ctaLabel: "I want this support",
+      whatsappMessage:
+        "Hi Fernando! I saw the services on your website and would like to know how you can help me buy property in Miami.",
     },
     gallery: {
       eyebrow: "A LOOK AT MIAMI",
@@ -409,6 +406,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
         "Pool deck at a high-end residence",
         "Pool and deck overlooking the ocean",
       ],
+      ctaLabel: "I want to see available properties",
+      whatsappMessage:
+        "Hi Fernando! I saw the photos on your website and would like to know more about available properties in Miami.",
     },
     process: {
       eyebrow: "HOW IT WORKS",
@@ -441,6 +441,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "I guide the entire closing process through the official handover of your keys.",
         },
       ],
+      ctaLabel: "I want to start my process",
+      whatsappMessage:
+        "Hi Fernando! I understand how the process works and would like to start my property search in Miami.",
     },
     about: {
       eyebrow: "WHO YOU'LL WORK WITH",
@@ -456,6 +459,37 @@ export const dictionaries: Record<Lang, Dictionary> = {
         "Portuguese-speaking service",
       ],
       ctaLabel: "Talk to Fernando",
+    },
+    investmentCase: {
+      eyebrow: "HOW TO INVEST IN MIAMI",
+      title: "Why Miami is one of the top destinations for investing abroad",
+      subtitle:
+        "Miami remains one of the most sought-after real estate markets for Brazilians — and for good reason.",
+      items: [
+        {
+          title: "Wealth protected in U.S. dollars",
+          description:
+            "Protect part of your wealth in a strong currency, in a market with a track record of consistent appreciation.",
+        },
+        {
+          title: "No visa required",
+          description:
+            "You don't need a visa, green card or citizenship to invest in property in the United States.",
+        },
+        {
+          title: "The process can be remote",
+          description:
+            "With a power of attorney and the right support, you can complete the investment without leaving Brazil.",
+        },
+        {
+          title: "Financing for foreign buyers",
+          description:
+            "Specific credit lines exist for Brazilian buyers, through partners I know and recommend.",
+        },
+      ],
+      ctaLabel: "I want to know if this is a good investment for me",
+      whatsappMessage:
+        "Hi Fernando! I saw the benefits of investing in Miami on your website and would like to understand if it's a good investment for my profile.",
     },
     faq: {
       eyebrow: "FREQUENTLY ASKED",
@@ -494,6 +528,9 @@ export const dictionaries: Record<Lang, Dictionary> = {
             "It's the final stage of the purchase, when paperwork and funds are formalized and the keys are officially transferred to you. I guide this process from start to finish.",
         },
       ],
+      ctaLabel: "My question isn't here",
+      whatsappMessage:
+        "Hi Fernando! I have a question about buying property in Miami that I didn't find in the website's FAQ.",
     },
     finalCta: {
       title: "Ready to take the first step?",
