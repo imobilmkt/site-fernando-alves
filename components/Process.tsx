@@ -2,6 +2,7 @@
 
 import { useLanguage } from "@/lib/language-context";
 import { whatsappHref } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { IconWhatsApp } from "./icons";
@@ -43,6 +44,7 @@ export default function Process() {
             href={whatsappHref(dict.process.whatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-4 text-sm font-semibold text-paper transition-colors hover:bg-graphite sm:text-base"
           >
             <IconWhatsApp className="h-4 w-4" />

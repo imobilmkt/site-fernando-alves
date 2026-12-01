@@ -2,6 +2,7 @@
 
 import { useLanguage } from "@/lib/language-context";
 import { whatsappHref } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import { IconArrowUpRight } from "./icons";
 
 export default function Hero() {
@@ -53,6 +54,7 @@ export default function Hero() {
             href={whatsappHref(dict.whatsapp.message)}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="inline-flex items-center justify-center gap-2 rounded-full bg-sky px-7 py-4 text-sm font-semibold text-ink transition-transform duration-200 hover:scale-[1.02] active:scale-[0.99] sm:text-base"
           >
             {dict.hero.ctaPrimary}

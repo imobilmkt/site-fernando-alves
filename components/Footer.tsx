@@ -2,6 +2,7 @@
 
 import { useLanguage } from "@/lib/language-context";
 import { SITE, whatsappHref, mailtoHref } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import LogoMark from "./Logo";
 
 export default function Footer() {
@@ -60,6 +61,7 @@ export default function Footer() {
                   href={whatsappHref(dict.whatsapp.message)}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={trackWhatsAppClick}
                   className="text-sm text-paper/75 transition-colors hover:text-paper"
                 >
                   {dict.footer.whatsapp} · {SITE.phoneDisplay}

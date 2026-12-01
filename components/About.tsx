@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLanguage } from "@/lib/language-context";
 import { whatsappHref } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import Reveal from "./Reveal";
 import { IconCheck } from "./icons";
 
@@ -56,6 +57,7 @@ export default function About() {
             href={whatsappHref(dict.whatsapp.message)}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="mt-9 inline-flex items-center justify-center rounded-full bg-ink px-7 py-3.5 text-sm font-semibold text-paper transition-colors hover:bg-graphite"
           >
             {dict.about.ctaLabel}

@@ -2,6 +2,7 @@
 
 import { useLanguage } from "@/lib/language-context";
 import { whatsappHref, mailtoHref } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import Reveal from "./Reveal";
 import { IconMail } from "./icons";
 
@@ -28,6 +29,7 @@ export default function FinalCta() {
               href={whatsappHref(dict.whatsapp.message)}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={trackWhatsAppClick}
               className="inline-flex w-full items-center justify-center rounded-full bg-sky px-8 py-4 text-sm font-semibold text-ink transition-transform hover:scale-[1.02] sm:w-auto sm:text-base"
             >
               {dict.finalCta.ctaPrimary}

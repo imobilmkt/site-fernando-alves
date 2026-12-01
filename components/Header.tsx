@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/lib/language-context";
 import { whatsappHref, SITE } from "@/lib/config";
+import { trackWhatsAppClick } from "@/lib/gtag";
 import LogoMark from "./Logo";
 import { IconMenu, IconClose } from "./icons";
 
@@ -93,6 +94,7 @@ export default function Header() {
             href={whatsappHref(dict.whatsapp.message)}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={trackWhatsAppClick}
             className="hidden rounded-full bg-ink px-5 py-2.5 text-[13.5px] font-semibold text-paper transition-colors hover:bg-graphite sm:inline-flex"
           >
             {dict.nav.cta}
@@ -156,6 +158,7 @@ export default function Header() {
               href={whatsappHref(dict.whatsapp.message)}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={trackWhatsAppClick}
               className="rounded-full bg-paper px-5 py-3.5 text-center text-sm font-semibold text-ink"
             >
               {dict.nav.cta}
