@@ -296,6 +296,31 @@ export const dictionaries: Record<Lang, Dictionary> = {
           answer:
             "É a etapa final da compra, quando a documentação e os recursos são formalizados e as chaves são oficialmente transferidas para você. Acompanho esse processo do início ao fim.",
         },
+        {
+          question: "Qual é a entrada mínima para financiar um imóvel como estrangeiro?",
+          answer:
+            "Bancos que atendem compradores internacionais costumam pedir uma entrada entre 30% e 40% do valor do imóvel — mais alta do que a exigida de cidadãos e residentes americanos. O percentual exato varia conforme o banco, o tipo de imóvel e o valor financiado, por isso comparo opções de financiamento para o seu caso específico.",
+        },
+        {
+          question: "Quais são os custos de fechamento (closing costs) em Miami?",
+          answer:
+            "De forma geral, os custos de fechamento ficam entre 2% e 5% do valor do imóvel, variando conforme a compra é à vista ou financiada e se o imóvel é novo ou de revenda. Apresento uma estimativa detalhada e por escrito antes de qualquer oferta.",
+        },
+        {
+          question: "Quanto é o imposto predial (property tax) em Miami?",
+          answer:
+            "A alíquota efetiva no condado de Miami-Dade costuma ficar perto de 1,8% a 2% do valor venal ao ano para quem não tem a isenção de residência principal (homestead), que normalmente não se aplica a compradores estrangeiros. O valor exato varia por cidade e bairro dentro do condado — calculo uma estimativa específica para o imóvel que você está avaliando.",
+        },
+        {
+          question: "Qual o retorno de aluguel (yield) que posso esperar em Miami?",
+          answer:
+            "O retorno líquido de aluguel costuma variar entre 3% e 6% ao ano, dependendo da taxa de condomínio (HOA), do imposto predial e do tipo de imóvel — unidades com taxa de condomínio mais alta tendem a ter yield líquido menor. Trabalho com você para projetar o retorno realista de cada imóvel antes da compra.",
+        },
+        {
+          question: "Preciso abrir uma empresa (LLC) para comprar o imóvel?",
+          answer:
+            "Não é obrigatório — você pode comprar em seu nome pessoal. Muitos investidores brasileiros optam por uma LLC americana por motivos de proteção patrimonial e planejamento sucessório e tributário. Explico as vantagens e desvantagens de cada estrutura para a sua situação, em parceria com contadores especializados em clientes internacionais.",
+        },
       ],
       ctaLabel: "Minha dúvida não está aqui",
       whatsappMessage:
@@ -526,6 +551,31 @@ export const dictionaries: Record<Lang, Dictionary> = {
           question: "What is 'closing' and how does it work?",
           answer:
             "It's the final stage of the purchase, when paperwork and funds are formalized and the keys are officially transferred to you. I guide this process from start to finish.",
+        },
+        {
+          question: "What's the minimum down payment to finance a property as a foreigner?",
+          answer:
+            "Banks that serve international buyers typically require a down payment between 30% and 40% of the property's value — higher than what's required from U.S. citizens and residents. The exact percentage depends on the lender, property type, and loan amount, so I compare financing options for your specific case.",
+        },
+        {
+          question: "What are the closing costs in Miami?",
+          answer:
+            "Closing costs generally run between 2% and 5% of the property's value, depending on whether the purchase is in cash or financed and whether the property is new construction or resale. I provide a detailed, written estimate before you make any offer.",
+        },
+        {
+          question: "How much is the property tax in Miami?",
+          answer:
+            "The effective rate in Miami-Dade County typically runs around 1.8% to 2% of assessed value per year for owners without a homestead exemption, which generally doesn't apply to foreign buyers. The exact amount varies by city and neighborhood within the county — I calculate a specific estimate for the property you're evaluating.",
+        },
+        {
+          question: "What rental yield can I expect in Miami?",
+          answer:
+            "Net rental yield typically ranges from 3% to 6% per year, depending on the HOA fee, property tax, and property type — units with higher HOA fees tend to have lower net yield. I work with you to project a realistic return for each property before you buy.",
+        },
+        {
+          question: "Do I need to set up an LLC to buy the property?",
+          answer:
+            "It's not required — you can buy in your personal name. Many Brazilian investors choose to set up a U.S. LLC for asset protection and estate and tax planning reasons. I explain the pros and cons of each structure for your situation, working alongside accountants who specialize in international clients.",
         },
       ],
       ctaLabel: "My question isn't here",

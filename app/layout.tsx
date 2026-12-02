@@ -6,6 +6,7 @@ import { LanguageProvider } from "@/lib/language-context";
 import WhatsAppFloatingButton from "@/components/WhatsAppFloatingButton";
 import { SITE } from "@/lib/config";
 import { GOOGLE_ADS_ID } from "@/lib/gtag";
+import { dictionaries } from "@/lib/dictionary";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -38,6 +39,11 @@ export const metadata: Metadata = {
     "corretor de imóveis em Miami",
     "imóveis para brasileiros em Miami",
     "investimento imobiliário na Flórida",
+    "financiamento imobiliário para estrangeiros em Miami",
+    "custos de fechamento closing costs Miami",
+    "imposto predial property tax Miami-Dade",
+    "LLC para comprar imóvel nos EUA",
+    "retorno de aluguel em Miami",
   ],
   alternates: {
     canonical: "/",
@@ -67,26 +73,70 @@ export const viewport: Viewport = {
   themeColor: "#121212",
 };
 
+const pt = dictionaries.pt;
+
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  name: SITE.name,
-  description,
-  url: SITE.url,
-  image: `${SITE.url}/media/fernando-portrait-1.jpg`,
-  telephone: SITE.phoneDisplay,
-  email: SITE.email,
-  areaServed: {
-    "@type": "City",
-    name: "Miami",
-  },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Miami",
-    addressRegion: "FL",
-    addressCountry: "US",
-  },
-  knowsLanguage: ["pt-BR", "en-US"],
+  "@graph": [
+    {
+      "@type": "RealEstateAgent",
+      "@id": `${SITE.url}/#broker`,
+      name: SITE.name,
+      description,
+      url: SITE.url,
+      image: `${SITE.url}/media/fernando-portrait-1.jpg`,
+      telephone: SITE.phoneDisplay,
+      email: SITE.email,
+      areaServed: {
+        "@type": "City",
+        name: "Miami",
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Miami",
+        addressRegion: "FL",
+        addressCountry: "US",
+      },
+      knowsLanguage: ["pt-BR", "en-US"],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: pt.services.title,
+        itemListElement: pt.services.items.map((item) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: item.title,
+            description: item.description,
+            areaServed: { "@type": "City", name: "Miami" },
+          },
+        })),
+      },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE.url}/#faq`,
+      mainEntity: pt.faq.items.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${SITE.url}/#como-funciona`,
+      name: pt.process.title,
+      description: pt.process.subtitle,
+      step: pt.process.steps.map((item, index) => ({
+        "@type": "HowToStep",
+        position: index + 1,
+        name: item.title,
+        text: item.description,
+      })),
+    },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
